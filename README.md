@@ -4,13 +4,14 @@ A focused practice sprint in data structures, algorithms and C++17. The objectiv
 
 ## Progress
 
-**3 / 54** planned problems have been implemented and reviewed. LeetCode acceptance is tracked separately.
+**4 / 54** planned problems have been implemented and reviewed. LeetCode acceptance is tracked separately.
 
 | Day | Problem | Time | Auxiliary space | Local tests | LeetCode |
 |---|---|---|---|---|---|
-| 01 | [1480. Running Sum of 1D Array](Day-01/1480_Running_Sum.cpp) | O(n) | O(1)* | Pass | Unverified |
-| 01 | [724. Find Pivot Index](Day-01/0724_Pivot_Index.cpp) | O(n) | O(1) | Pass | Unverified |
-| 01 | [1732. Find the Highest Altitude](Day-01/1732_Highest_Altitude.cpp) | O(n) | O(1) | Pass | Unverified |
+| 01 | [1480. Running Sum of 1D Array](Day-01/1480_Running_Sum.cpp) | O(n) | O(1)* | Pass | Accepted |
+| 01 | [724. Find Pivot Index](Day-01/0724_Pivot_Index.cpp) | O(n) | O(1) | Pass | Accepted |
+| 01 | [1732. Find the Highest Altitude](Day-01/1732_Highest_Altitude.cpp) | O(n) | O(1) | Pass | Accepted |
+| 02 | [485. Max Consecutive Ones](Day-02/0485_Max_Consecutive_Ones.cpp) | O(n) | O(1) | Pass | Unverified |
 
 *Excludes the returned output vector.
 
@@ -37,9 +38,13 @@ With a C++17 compiler such as G++, run these commands in the repository root on 
 ```powershell
 g++ -std=c++17 -O2 tests/day01.cpp -o day01-test.exe
 .\day01-test.exe
+g++ -std=c++17 -O2 tests/day02.cpp -o day02-test.exe
+.\day02-test.exe
 ```
 
-The tests compare all three algorithms with straightforward reference calculations over 19,530 small arrays, including zeros, negatives, repeated values and single-element cases, plus two examples. A passing local test is independent of LeetCode judge acceptance.
+The Day 1 tests compare all three algorithms with straightforward reference calculations over 19,530 small arrays, including zeros, negatives, repeated values and single-element cases, plus two examples. A passing local test is independent of LeetCode judge acceptance.
+
+The Day 2 tests compare Max Consecutive Ones against every nonempty binary array of length up to 16 (131,070 inputs).
 
 ## Practice workflow
 
@@ -60,4 +65,5 @@ git push
 - [1480. Running Sum of 1D Array](https://leetcode.com/problems/running-sum-of-1d-array/)
 - [724. Find Pivot Index](https://leetcode.com/problems/find-pivot-index/)
 - [1732. Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/)
-- [485. Max Consecutive Ones — next](https://leetcode.com/problems/max-consecutive-ones/)
+- [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/)
+- [121. Best Time to Buy and Sell Stock — next](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
