@@ -26,5 +26,6 @@ The Boolean array replaces hash-table lookups, insertion and erasure with direct
 - Assigning zero to a map value does not remove its key. Use `erase()` when using a map for membership, or use an unordered set.
 - The right index in the saved solution is exclusive after insertion; window length is `right - left`. Update the maximum for every valid extension. Both indices move forward at most n times.
 - The direct-index array admits a character only when its membership entry is false, and clears the entry for the outgoing left character when shrinking.
+- Choose a fixed-size window when the problem specifies an exact length. Choose a variable-size window when validity depends on a condition that can be restored by moving the left boundary forward.
 
 See [Day 6 tests](../tests/day06.cpp).
