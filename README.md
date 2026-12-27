@@ -4,7 +4,7 @@ A focused practice sprint in data structures, algorithms and C++17. The objectiv
 
 ## Progress
 
-**12 / 54** planned problems have been implemented and reviewed. LeetCode acceptance is tracked separately.
+**18 / 54** planned problems have been implemented and reviewed. LeetCode acceptance is tracked separately.
 
 | Day | Problem | Time | Auxiliary space | Local tests | LeetCode |
 |---|---|---|---|---|---|
@@ -20,6 +20,12 @@ A focused practice sprint in data structures, algorithms and C++17. The objectiv
 | 04 | [283. Move Zeroes](Day-04/0283_Move_Zeroes.cpp) | O(n) | O(1) | Pass | Unverified |
 | 04 | [26. Remove Duplicates from Sorted Array](Day-04/0026_Remove_Duplicates_from_Sorted_Array.cpp) | O(n) | O(1) | Pass | Unverified |
 | 04 | [27. Remove Element](Day-04/0027_Remove_Element.cpp) | O(n) | O(1) | Pass | Unverified |
+| 05 | [344. Reverse String](Day-05/0344_Reverse_String.cpp) | O(n) | O(1) | Pass | Unverified |
+| 05 | [125. Valid Palindrome](Day-05/0125_Valid_Palindrome.cpp) | O(n) | O(1), excluding input copy | Pass | Unverified |
+| 05 | [167. Two Sum II](Day-05/0167_Two_Sum_II.cpp) | O(n) | O(1) | Pass | Unverified |
+| 06 | [643. Maximum Average Subarray I](Day-06/0643_Maximum_Average_Subarray_I.cpp) | O(n) | O(1) | Pass | Unverified |
+| 06 | [1456. Maximum Number of Vowels](Day-06/1456_Maximum_Number_of_Vowels.cpp) | O(n) | O(1), excluding input copy | Pass | Unverified |
+| 06 | 3. Longest Substring Without Repeating Characters: [hash map](Day-06/0003_Longest_Substring_Without_Repeating_Characters.cpp), [Boolean array](Day-06/0003_Longest_Substring_Without_Repeating_Characters_Boolean_Array.cpp) | O(n) (average for hash map) | O(1) for a fixed character alphabet, excluding input copy | Pass | Unverified |
 
 *Excludes the returned output vector.
 
@@ -27,7 +33,7 @@ A focused practice sprint in data structures, algorithms and C++17. The objectiv
 
 ## Study plan
 
-Completed sessions: [Day 1 - Prefix sums](Day-01/README.md) | [Day 2 - One-pass optimization](Day-02/README.md) | [Day 3 - Hashing](Day-03/README.md) | [Day 4 - In-place manipulation](Day-04/README.md)
+Completed sessions: [Day 1 - Prefix sums](Day-01/README.md) | [Day 2 - One-pass optimization](Day-02/README.md) | [Day 3 - Hashing](Day-03/README.md) | [Day 4 - In-place manipulation](Day-04/README.md) | [Day 5 - Opposite-direction two pointers](Day-05/README.md) | [Day 6 - Sliding window](Day-06/README.md)
 
 | Days | Topics |
 |---|---|
@@ -45,7 +51,7 @@ The plan targets 36 core problems and 18 optional challenges. Review attempts ar
 
 ## Testing locally
 
-See the [test guide](tests/README.md) for compilation commands, reference methods and case counts. All twelve reviewed solutions pass their local tests. A passing local test is independent of LeetCode judge acceptance.
+See the [test guide](tests/README.md) for compilation commands, reference methods and case counts. All reviewed solutions listed above pass their local tests. A passing local test is independent of LeetCode judge acceptance.
 
 ## Practice workflow
 
@@ -79,3 +85,9 @@ git push
 - [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/)
 - [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
 - [27. Remove Element](https://leetcode.com/problems/remove-element/)
+- [344. Reverse String](https://leetcode.com/problems/reverse-string/)
+- [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
+- [167. Two Sum II](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)
+- [643. Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/)
+- [1456. Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/)
+- [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
