@@ -59,11 +59,11 @@ See the [test guide](tests/README.md) for compilation commands, reference method
 2. Check edge cases and review the code.
 3. Submit the solution on LeetCode. Update the acceptance column only after confirmation.
 4. Save the reviewed code in the corresponding day directory, using the LeetCode number in its filename.
-5. On explicit request, commit pending changes separately by sprint day or component, then push those commits together.
+5. On explicit request, commit pending changes separately by sprint day or component, then push those commits together. Use the consistent daily commit subject `Document Day N: Topic` for the day's solutions and study notes.
 
 ```powershell
 git add Day-04
-git commit -m "Complete Day 4 in-place array manipulation"
+git commit -m "Document Day 4: In-place array manipulation"
 git add tests
 git commit -m "Add and update correctness tests"
 git add README.md
