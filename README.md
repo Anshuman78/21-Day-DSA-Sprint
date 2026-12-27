@@ -27,6 +27,8 @@ A focused practice sprint in data structures, algorithms and C++17. The objectiv
 
 ## Study plan
 
+Completed sessions: [Day 1 - Prefix sums](Day-01/README.md) | [Day 2 - One-pass optimization](Day-02/README.md) | [Day 3 - Hashing](Day-03/README.md) | [Day 4 - In-place manipulation](Day-04/README.md)
+
 | Days | Topics |
 |---|---|
 | 1–3 | Prefix sums, one-pass optimization and hashing |
@@ -43,36 +45,7 @@ The plan targets 36 core problems and 18 optional challenges. Review attempts ar
 
 ## Testing locally
 
-With a C++17 compiler such as G++, run these commands in the repository root on Windows PowerShell.
-
-```powershell
-g++ -std=c++17 -O2 tests/day01.cpp -o day01-test.exe
-.\day01-test.exe
-g++ -std=c++17 -O2 tests/day02.cpp -o day02-test.exe
-.\day02-test.exe
-g++ -std=c++17 -O2 tests/day03.cpp -o day03-test.exe
-.\day03-test.exe
-g++ -std=c++17 -O2 tests/day04.cpp -o day04-test.exe
-.\day04-test.exe
-```
-
-The Day 1 tests compare all three algorithms with straightforward reference calculations over 19,530 small arrays, including zeros, negatives, repeated values and single-element cases, plus two examples. A passing local test is independent of LeetCode judge acceptance.
-
-The Day 2 tests compare Max Consecutive Ones against every nonempty binary array of length up to 16 (131,070 inputs). Best Time to Buy and Sell Stock is compared with a brute-force reference for every nonempty array of prices from 0 to 4 of length up to 7, plus seven targeted cases (97,662 inputs).
-
-Maximum Subarray is compared with a brute-force reference for every nonempty array of integers from -2 to 2 of length up to 7, plus eight targeted cases (97,663 inputs), including single elements and all-negative arrays.
-
-The Day 3 Contains Duplicate tests compare the hash-set solution with pairwise comparisons over every nonempty array of integers from -2 to 2 of length up to 7, plus six targeted cases (97,661 inputs).
-
-Two Sum is checked against a pairwise reference for arrays of integers from -2 to 2 of lengths 2 through 6 and all targets from -4 to 4, plus seven targeted cases (175,732 array-target pairs). Tests verify distinct, valid indices and the expected sum; inputs with no solution or multiple valid pairs additionally exercise behavior beyond the problem's unique-solution guarantee.
-
-Valid Anagram is checked against sorting both strings for every pair of nonempty strings over the alphabet a, b, c of length up to 5, plus eight targeted cases (131,777 string pairs).
-
-The Day 4 Move Zeroes tests compare the entire modified array against a separate stable filter for every nonempty array of integers from -2 to 2 of length up to 7, plus six targeted cases (97,661 arrays), including arrays with no zeroes and arrays containing only zeroes.
-
-Remove Duplicates from Sorted Array is checked against an ordered-set reference for every distinct nonempty nondecreasing array of integers from -2 to 2 of length up to 10, plus six targeted cases (3,008 arrays). The tests verify both the returned length and the modified prefix.
-
-Remove Element is checked against an erase-remove reference for every array of integers from 0 to 4 of length 0 through 7 and every removal value from 0 to 5, plus six targeted cases (585,942 array-value pairs). Tests verify the count and the retained prefix, including empty arrays.
+See the [test guide](tests/README.md) for compilation commands, reference methods and case counts. All twelve reviewed solutions pass their local tests. A passing local test is independent of LeetCode judge acceptance.
 
 ## Practice workflow
 
@@ -80,11 +53,15 @@ Remove Element is checked against an erase-remove reference for every array of i
 2. Check edge cases and review the code.
 3. Submit the solution on LeetCode. Update the acceptance column only after confirmation.
 4. Save the reviewed code in the corresponding day directory, using the LeetCode number in its filename.
-5. Commit and push all pending solutions and progress updates only on explicit request.
+5. On explicit request, commit pending changes separately by sprint day or component, then push those commits together.
 
 ```powershell
-git add Day-01 README.md
-git commit -m "Add Day 1 prefix sum solutions"
+git add Day-04
+git commit -m "Complete Day 4 in-place array manipulation"
+git add tests
+git commit -m "Add and update correctness tests"
+git add README.md
+git commit -m "Update sprint progress and learning notes"
 git push
 ```
 
