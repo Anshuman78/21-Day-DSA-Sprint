@@ -15,5 +15,6 @@
 - For general non-ASCII C++ character input, cast a potentially negative `char` to `unsigned char` before calling `<cctype>` functions; this problem uses printable ASCII.
 - For a sorted array, move the left index when the sum is too small and the right index when the sum is too large. Only return when the sum matches the target, using distinct 1-based indices.
 - Computing the sum once per iteration and using mutually exclusive branches can make the pointer decisions easier to reason about.
+- In Two Sum II, if the sum is too small, no remaining pair using the current left element can reach the target. If it is too large, no remaining pair using the current right element can reach the target. Sorting justifies eliminating that endpoint.
 
 See [Day 5 tests](../tests/day05.cpp).
